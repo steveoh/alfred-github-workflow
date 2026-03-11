@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+*.log
+.github/skills/*
+
+# Security: Never commit config files with tokens
+config.json
+config.json.backup
+.env
+.env.local
+*.token
+
+# IDE files
+.vscode/
+.idea/
